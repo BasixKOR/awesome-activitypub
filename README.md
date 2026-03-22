@@ -31,6 +31,7 @@ Services supporting ActivityPub federation.
 * [Hubzilla](https://project.hubzilla.org) - Macroblogging social network supports Zot, OStatus, diaspora, ActivityPub.
 * [Mastodon](https://joinmastodon.org/) - Microblogging service based on ActivityPub and OStatus protocol.
 * [Misskey](https://github.com/syuilo/misskey) - Microblogging service based on ActivityPub.
+  * [misskey-llm-bot](https://github.com/syskuku/misskey-llm-bot) - LLM-powered auto-reply bot for Misskey with multi-model support and one-command deployment.
 * [PeerTube](https://github.com/Chocobozzz/PeerTube) - Video streaming platform with ActivityPub and WebTorrent.
 * [BookWyrm](https://joinbookwyrm.com/) - A social network for tracking your reading and talking about books.
 * [PixelFed](https://pixelfed.org/) - Federated Image Sharing.
